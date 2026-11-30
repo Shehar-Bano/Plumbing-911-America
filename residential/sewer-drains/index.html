@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0"
+    />
+    <title>
+      911 Plumbing America | Sewer &amp; Drain Repair, Cleaning &amp;
+      Replacement DFW
+    </title>
+    <meta
+      name="description"
+      content="Professional sewer line repair, excavation, hydro-jetting, and drain cleaning in Dallas-Fort Worth, TX. Same-day emergency service, camera inspection, licensed plumbers. Call 817-659-5098."
+    />
+    <link rel="canonical" href="https://911plumbingamerica.com/sewer-drains" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../../images/logo.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Open+Sans:wght@400;500;600;700&family=Dancing+Script:wght@700&family=Yellowtail&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Unified Navbar & Footer Stylesheet -->
+    <link rel="stylesheet" href="navbar-footer.css?v=25" />
+    <link rel="stylesheet" href="style.css?v=25" />
+  </head>
+
+  <body>
+    <!-- ========================================================
+       1. MAIN HEADER / NAVBAR (Shared Component)
+  ======================================================== -->
+    <div id="site-header" data-page="sewer-drains" data-root="../../"></div>
+
+    <!-- ========================================================
+       2. HERO CAROUSEL SECTION
+  ======================================================== -->
+    <section class="hero-carousel-section" id="hero">
+      <!-- Carousel Background Slides -->
+      <div
+        class="hero-carousel-container"
+        aria-label="Sewer & Drain Job Carousel"
+      >
+        <!-- Slide 1 -->
+        <div class="hero-carousel-slide active" data-slide-index="0">
+          <img
+            src="images/sewer-slide-1.jpg"
+            alt="Underground Trenching & Concrete Floor Excavation in Dallas-Fort Worth"
+          />
+        </div>
+        <!-- Slide 2 -->
+        <div class="hero-carousel-slide" data-slide-index="1">
+          <img
+            src="images/sewer-slide-2.jpg"
+            alt="Precision Cleanouts & Underground Pipe Layout Installation"
+          />
+        </div>
+        <!-- Slide 3 -->
+        <div class="hero-carousel-slide" data-slide-index="2">
+          <img
+            src="images/sewer-slide-3.jpg"
+            alt="911 Plumbing America Plumbers Working in Deep Excavation Trench"
+          />
+        </div>
+        <!-- Slide 4 -->
+        <div class="hero-carousel-slide" data-slide-index="3">
+          <img
+            src="images/sewer-slide-4.jpg"
+            alt="Heavy Soil Underground Drainage Replacement & Rerouting"
+          />
+        </div>
+        <!-- Slide 5 -->
+        <div class="hero-carousel-slide" data-slide-index="4">
+          <img
+            src="images/sewer-slide-5.jpg"
+            alt="New Heavy-Duty PVC Drain Lines & Blue PEX Installation"
+          />
+        </div>
+      </div>
+
+      <!-- Left-Side Gradient Shadow Overlay (Exact same as Water Heaters Hero) -->
+      <div class="hero-overlay-dark"></div>
+
+      <!-- Carousel Indicator Dots -->
+      <div class="carousel-dots" role="tablist" aria-label="Carousel Slides">
+        <span
+          class="carousel-dot active"
+          data-slide="0"
+          role="tab"
+          aria-label="Slide 1"
+        ></span>
+        <span
+          class="carousel-dot"
+          data-slide="1"
+          role="tab"
+          aria-label="Slide 2"
+        ></span>
+        <span
+          class="carousel-dot"
+          data-slide="2"
+          role="tab"
+          aria-label="Slide 3"
+        ></span>
+        <span
+          class="carousel-dot"
+          data-slide="3"
+          role="tab"
+          aria-label="Slide 4"
+        ></span>
+        <span
+          class="carousel-dot"
+          data-slide="4"
+          role="tab"
+          aria-label="Slide 5"
+        ></span>
+      </div>
+
+      <!-- Hero Content (Anchored to the Left over Left-Side Dark Shadow) -->
+      <div class="hero-content-wrapper hero-content-left-align">
+        <div class="hero-text-col">
+          <div class="real-job-pill">
+            <span class="pulse-dot"></span>
+            <span>Real DFW Projects • On-Site Excavation</span>
+          </div>
+          <span class="hero-eyebrow"
+            >DFW's Trusted Sewer &amp; Drain Specialists</span
+          >
+          <h1 class="hero-title-main">
+            SEWER &amp; DRAIN
+            <span class="highlight-yellow">REPAIR &amp; CLEANING</span>
+          </h1>
+
+          <!-- Action Buttons (Single Row, Compact Size) -->
+          <div class="hero-buttons-row">
+            <a
+              href="tel:8176595098"
+              class="btn-hero-red"
+              title="Call Now 817-659-5098"
+            >
+              <i class="fa-solid fa-phone"></i>
+              <span>CALL NOW 817-659-5098</span>
+            </a>
+            <button
+              class="btn-hero-yellow"
+              onclick="openScheduleModal()"
+              title="Schedule Service Online"
+            >
+              <i class="fa-regular fa-calendar-check"></i>
+              <span>SCHEDULE ONLINE NOW</span>
+            </button>
+          </div>
+
+          <!-- Feature Bullets -->
+          <div class="hero-bullets-grid">
+            <div class="hero-bullet-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>HD Video Camera Inspection</span>
+            </div>
+            <div class="hero-bullet-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Heavy Excavation &amp; Tunneling</span>
+            </div>
+            <div class="hero-bullet-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Hydro-Jetting &amp; Descaling</span>
+            </div>
+            <div class="hero-bullet-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>100% Satisfaction Guarantee</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Trust Bar -->
+      <div class="hero-trust-bar">
+        <div class="container trust-bar-flex">
+          <div class="trust-bar-item">
+            <i class="fa-solid fa-bolt"></i>
+            <span>Same-Day Emergency Dispatch</span>
+          </div>
+          <div class="trust-bar-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Licensed &amp; Insured (M-36477)</span>
+          </div>
+          <div class="trust-bar-item">
+            <i class="fa-solid fa-medal"></i>
+            <span>2-Year Warranty on Major Replacements</span>
+          </div>
+          <div class="trust-bar-item">
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+            <span>Upfront Pricing • No Hidden Digging Fees</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+       3. SERVICES SECTION
+  ======================================================== -->
+    <section class="services-section" id="services-section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Comprehensive Solutions</span>
+          <h2 class="section-heading">Expert Sewer &amp; Drain Services</h2>
+          <p class="section-desc">
+            From simple clogs to complex underground sewer line excavation, our
+            licensed team has the heavy equipment and camera technology to solve
+            your plumbing problems right the first time.
+          </p>
+        </div>
+
+        <div class="services-grid-3col">
+          <!-- 1. Sewer Line Repair & Replacement -->
+          <div
+            class="service-box-card"
+            onclick="openScheduleModal('Sewer Line Repair')"
+          >
+            <div>
+              <div class="service-box-top">
+                <div class="service-icon-wrap">
+                  <i class="fa-solid fa-road"></i>
+                </div>
+                <span class="service-badge">Full Excavation</span>
+              </div>
+              <h3>Sewer Line Repair &amp; Replacement</h3>
+              <p>
+                Complete underground excavation, pipe replacement, and
+                code-compliant installations for damaged, cracked, or collapsed
+                sewer mains.
+              </p>
+            </div>
+            <div class="service-link-btn">
+              <span>Schedule Inspection</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <!-- 2. $69 Drain Cleaning -->
+          <div
+            class="service-box-card"
+            onclick="openScheduleModal('$69 Drain Cleaning Special')"
+          >
+            <div>
+              <div class="service-box-top">
+                <div class="service-icon-wrap">
+                  <i class="fa-solid fa-faucet-drip"></i>
+                </div>
+                <span
+                  class="service-badge"
+                  style="background: #fef3c7; color: #92400e"
+                  >$69 Special</span
+                >
+              </div>
+              <h3>Clogged Drain Cleaning</h3>
+              <p>
+                Fast same-day snaking and clearing for kitchen sinks, bathroom
+                showers, tubs, and main lines to restore full gravity flow.
+              </p>
+            </div>
+            <div class="service-link-btn">
+              <span>Claim $69 Special</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <!-- 3. HD Video Camera Inspection -->
+          <div
+            class="service-box-card"
+            onclick="openScheduleModal('Camera Inspection')"
+          >
+            <div>
+              <div class="service-box-top">
+                <div class="service-icon-wrap">
+                  <i class="fa-solid fa-video"></i>
+                </div>
+                <span class="service-badge">Pinpoint Accuracy</span>
+              </div>
+              <h3>HD Video Camera Inspection</h3>
+              <p>
+                High-definition optical sewer camera inspection to locate roots,
+                bellies, fractures, and blockages with exact depth and location.
+              </p>
+            </div>
+            <div class="service-link-btn">
+              <span>Book Camera Scan</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <!-- 4. Hydro-Jetting -->
+          <div
+            class="service-box-card"
+            onclick="openScheduleModal('Hydro-jetting')"
+          >
+            <div>
+              <div class="service-box-top">
+                <div class="service-icon-wrap">
+                  <i class="fa-solid fa-droplet"></i>
+                </div>
+                <span class="service-badge">Heavy Duty</span>
+              </div>
+              <h3>Hydro-Jetting &amp; Descaling</h3>
+              <p>
+                Industrial 4,000 PSI high-pressure water jetting blasts away
+                stubborn grease, scale, silt, and invasive tree roots in
+                commercial and residential pipes.
+              </p>
+            </div>
+            <div class="service-link-btn">
+              <span>Schedule Hydro-Jet</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <!-- 5. Slab Leak & Under-Slab Tunneling -->
+          <div
+            class="service-box-card"
+            onclick="openScheduleModal('Slab Leak Repair')"
+          >
+            <div>
+              <div class="service-box-top">
+                <div class="service-icon-wrap">
+                  <i class="fa-solid fa-house-crack"></i>
+                </div>
+                <span class="service-badge">Foundation Safe</span>
+              </div>
+              <h3>Slab Leak Detection &amp; Repair</h3>
+              <p>
+                Non-invasive acoustic leak detection, under-slab tunneling, and
+                trenchless foundation repairs protecting your concrete
+                foundation.
+              </p>
+            </div>
+            <div class="service-link-btn">
+              <span>Detect Slab Leaks</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <!-- 6. Cleanout Installation & Maintenance -->
+          <div
+            class="service-box-card"
+            onclick="openScheduleModal('Cleanout Installation')"
+          >
+            <div>
+              <div class="service-box-top">
+                <div class="service-icon-wrap">
+                  <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <span class="service-badge">Easy Access</span>
+              </div>
+              <h3>Two-Way Cleanout Installation</h3>
+              <p>
+                Exterior yard cleanouts provide seamless access for future
+                snaking, maintenance, and municipal line isolation without
+                tearing up floors.
+              </p>
+            </div>
+            <div class="service-link-btn">
+              <span>Install Cleanout</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+       4. REAL PROJECT GALLERY SECTION
+  ======================================================== -->
+    <section class="project-gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Real DFW Jobs</span>
+          <h2 class="section-heading">
+            Our Recent Sewer &amp; Drain Excavations
+          </h2>
+          <p class="section-desc">
+            Click on any photo to view our actual technicians installing
+            code-compliant underground sewer drainage across North Texas.
+          </p>
+        </div>
+
+        <!-- Gallery Carousel Component -->
+        <div class="gallery-carousel-wrapper">
+          <button
+            class="gallery-carousel-arrow gallery-prev-arrow"
+            id="galleryPrevBtn"
+            aria-label="Previous photos"
+            title="Previous"
+          >
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <div class="gallery-carousel-track" id="galleryCarouselTrack">
+            <div
+              class="gallery-item"
+              onclick="openScheduleModal('Sewer Line Repair')"
+            >
+              <img
+                src="images/sewer-slide-5.jpg"
+                alt="Concrete Floor Trenching & Underground Excavation"
+              />
+              <div class="gallery-caption">
+                Trenching &amp; Concrete Excavation
+              </div>
+            </div>
+            <div
+              class="gallery-item"
+              onclick="openScheduleModal('Cleanout Installation')"
+            >
+              <img
+                src="images/sewer-slide-1.jpg"
+                alt="Two-Way Cleanouts & Foundation Drainage Reroute"
+              />
+              <div class="gallery-caption">
+                Two-Way Cleanouts &amp; Pipe Layout
+              </div>
+            </div>
+            <div
+              class="gallery-item"
+              onclick="openScheduleModal('Sewer Line Replacement')"
+            >
+              <img
+                src="images/sewer-slide-2.jpg"
+                alt="911 Plumbing America Crew Working in Deep Sewer Trench"
+              />
+              <div class="gallery-caption">
+                911 Plumbing America Crew On-Site
+              </div>
+            </div>
+            <div
+              class="gallery-item"
+              onclick="openScheduleModal('Sewer Line Replacement')"
+            >
+              <img
+                src="images/sewer-slide-3.jpg"
+                alt="Heavy Underground Pipe Replacement & Backfill Prep"
+              />
+              <div class="gallery-caption">Underground Sewer Replacement</div>
+            </div>
+            <div
+              class="gallery-item"
+              onclick="openScheduleModal('Drain Line Inspection')"
+            >
+              <img
+                src="images/sewer-slide-4.jpg"
+                alt="Heavy-Duty PVC Drain Lines & Pressure Testing"
+              />
+              <div class="gallery-caption">
+                Heavy-Duty PVC Line Installation
+              </div>
+            </div>
+            <div
+              class="gallery-item"
+              onclick="openScheduleModal('Sewer Line Excavation')"
+            >
+              <img
+                src="images/sewer-slide-1.jpg"
+                alt="Deep Foundation Excavation & Repair"
+              />
+              <div class="gallery-caption">Deep Foundation Excavation</div>
+            </div>
+            <div
+              class="gallery-item"
+              onclick="openScheduleModal('Pipe Alignment')"
+            >
+              <img
+                src="images/sewer-slide-2.jpg"
+                alt="Precision Sewer Line Grade & Alignment"
+              />
+              <div class="gallery-caption">Laser Grade Pipe Alignment</div>
+            </div>
+          </div>
+
+          <button
+            class="gallery-carousel-arrow gallery-next-arrow"
+            id="galleryNextBtn"
+            aria-label="Next photos"
+            title="Next"
+          >
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <!-- Gallery Carousel Dots Indicator -->
+        <div class="gallery-carousel-dots" id="galleryDots"></div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+       5. WHY CHOOSE US SECTION
+  ======================================================== -->
+    <section class="why-choose-section" id="why-choose">
+      <div class="container">
+        <div class="why-choose-grid">
+          <div class="why-choose-left">
+            <span class="section-eyebrow" style="color: #60a5fa"
+              >The 911 Plumbing America Advantage</span
+            >
+            <h2>
+              Why DFW Homeowners Trust Us For
+              <span class="text-yellow">Sewer &amp; Drain Repairs</span>
+            </h2>
+            <p>
+              Sewer and drain problems are emergencies that can threaten your
+              home's foundation and sanitation. We respond quickly with master
+              plumbers, heavy digging machinery, and clear, transparent pricing.
+            </p>
+
+            <div class="reasons-list">
+              <div class="reason-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Licensed &amp; Insured Master Plumbers</h4>
+                  <p>
+                    Fully compliant with Texas State Board of Plumbing Examiners
+                    (License: M-36477).
+                  </p>
+                </div>
+              </div>
+              <div class="reason-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Heavy Excavation &amp; Tunneling Capabilities</h4>
+                  <p>
+                    Equipped for under-slab tunneling and deep trench excavation
+                    without damaging foundations.
+                  </p>
+                </div>
+              </div>
+              <div class="reason-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Upfront Honest Pricing Before We Dig</h4>
+                  <p>
+                    No surprise digging charges or hidden fees. Transparent,
+                    itemized written estimates.
+                  </p>
+                </div>
+              </div>
+              <div class="reason-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>2-Year Warranty on Major Sewer Replacements</h4>
+                  <p>
+                    Guaranteed peace of mind backed by our full 100%
+                    satisfaction guarantee.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-choose-right">
+            <div class="promo-banner-card">
+              <span class="card-badge-top">LIMITED TIME OFFER</span>
+              <h3>DRAIN CLEANING SPECIAL</h3>
+              <div class="deal-price">$69</div>
+              <p>
+                Get any residential drain flowing freely again. Includes
+                thorough inspection and expert recommendations.
+              </p>
+              <button
+                class="btn-hero-yellow"
+                style="width: 100%; justify-content: center"
+                onclick="openScheduleModal('$69 Drain Cleaning Special')"
+              >
+                <i class="fa-regular fa-calendar-check"></i> CLAIM $69 SPECIAL
+                NOW
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+       6. BOTTOM FOOTER BAR (Shared Component)
+  ======================================================== -->
+    <div id="site-footer" data-page="sewer-drains" data-root="../../"></div>
+
+    <!-- ========================================================
+       7. FIXED BOTTOM ACTION BAR (Mobile)
+  ======================================================== -->
+    <div class="bottom-action-bar">
+      <a href="tel:8176595098" class="bottom-btn bottom-btn-yellow">
+        Call Now 817-659-5098
+      </a>
+      <button class="bottom-btn bottom-btn-blue" onclick="openScheduleModal()">
+        Schedule Service
+      </button>
+      <a href="sms:8176595098" class="bottom-btn bottom-btn-yellow">
+        Text Us
+      </a>
+    </div>
+
+    <!-- ========================================================
+       8. INTERACTIVE BOOKING MODAL
+  ======================================================== -->
+    <div
+      class="modal-backdrop"
+      id="scheduleModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3 id="modalTitle">Schedule Sewer &amp; Drain Service</h3>
+          <button
+            class="modal-close-btn"
+            onclick="closeScheduleModal()"
+            aria-label="Close modal"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="modal-body">
+          <form id="bookingForm" onsubmit="handleBookingSubmit(event)">
+            <input
+              type="hidden"
+              name="source"
+              id="leadSource"
+              value="911plumbingamerica.com/sewer-drains"
+            />
+
+            <div class="form-group">
+              <label for="serviceType">Service Needed</label>
+              <select id="serviceType" name="serviceType" required>
+                <option value="Sewer Line Repair &amp; Replacement">
+                  Sewer Line Repair &amp; Replacement
+                </option>
+                <option value="$69 Drain Cleaning Special">
+                  $69 Drain Cleaning Special
+                </option>
+                <option value="HD Camera Inspection">
+                  HD Camera Inspection
+                </option>
+                <option value="Hydro-Jetting &amp; Descaling">
+                  Hydro-Jetting &amp; Descaling
+                </option>
+                <option value="Slab Leak Detection &amp; Repair">
+                  Slab Leak Detection &amp; Repair
+                </option>
+                <option value="Cleanout Installation">
+                  Cleanout Installation
+                </option>
+                <option value="Emergency Sewer Backup">
+                  Emergency Sewer Backup
+                </option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Your Full Name</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="John Doe"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="(817) 659-5098"
+                  required
+                  autocomplete="tel"
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="preferredDate">Preferred Date</label>
+                <input
+                  type="date"
+                  id="preferredDate"
+                  name="preferredDate"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="preferredTime">Preferred Time</label>
+                <select id="preferredTime" name="preferredTime">
+                  <option value="Morning (8 AM - 12 PM)">
+                    Morning (8 AM - 12 PM)
+                  </option>
+                  <option value="Afternoon (12 PM - 4 PM)">
+                    Afternoon (12 PM - 4 PM)
+                  </option>
+                  <option value="Evening (4 PM - 7 PM)">
+                    Evening (4 PM - 7 PM)
+                  </option>
+                  <option value="Immediate Same-Day Emergency">
+                    Immediate Same-Day Emergency
+                  </option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="address">DFW Address / Zip Code</label>
+              <input
+                type="text"
+                id="address"
+                name="address"
+                placeholder="e.g. 75240 Dallas, TX"
+                required
+                autocomplete="street-address"
+              />
+            </div>
+
+            <button
+              type="submit"
+              id="submitBookingBtn"
+              class="btn-submit-modal"
+            >
+              <span>CONFIRM MY APPOINTMENT</span>
+            </button>
+
+            <div class="confirmation-alert" id="confirmAlert">
+              <i class="fa-solid fa-circle-check"></i>
+              <span id="confirmAlertText">
+                <strong>Thank you!</strong> Your request has been scheduled. A
+                technician will contact you immediately at
+                <strong>817-659-5098</strong>.
+              </span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Page Scripts -->
+    <script src="main.js?v=25"></script>
+    <!-- Shared Components Loader -->
+    <script src="components.js?v=25"></script>
+
+    <!-- Carousel Direct Initializer -->
+    <script>
+      (function () {
+        const track = document.getElementById("galleryCarouselTrack");
+        const prev = document.getElementById("galleryPrevBtn");
+        const next = document.getElementById("galleryNextBtn");
+        const dotsContainer = document.getElementById("galleryDots");
+        if (!track) return;
+
+        const items = track.querySelectorAll(".gallery-item");
+        function getStep() {
+          if (!items.length) return 296;
+          const style = window.getComputedStyle(track);
+          const gap = parseFloat(style.gap) || 16;
+          return items[0].offsetWidth + gap;
+        }
+
+        function updateDots() {
+          if (!dotsContainer) return;
+          const step = getStep();
+          const currentIdx = Math.min(
+            items.length - 1,
+            Math.max(0, Math.round(track.scrollLeft / step)),
+          );
+          const dots = dotsContainer.querySelectorAll(".gallery-dot");
+          dots.forEach((dot, idx) => {
+            dot.classList.toggle("active", idx === currentIdx);
+          });
+        }
+
+        function renderDots() {
+          if (!dotsContainer) return;
+          dotsContainer.innerHTML = "";
+          items.forEach((_, idx) => {
+            const dot = document.createElement("span");
+            dot.className = "gallery-dot" + (idx === 0 ? " active" : "");
+            dot.addEventListener("click", () => {
+              track.scrollTo({ left: idx * getStep(), behavior: "smooth" });
+            });
+            dotsContainer.appendChild(dot);
+          });
+        }
+
+        if (prev) {
+          prev.onclick = function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const step = getStep();
+            const maxScroll = track.scrollWidth - track.clientWidth;
+            if (track.scrollLeft <= 10) {
+              track.scrollTo({ left: maxScroll, behavior: "smooth" });
+            } else {
+              track.scrollBy({ left: -step, behavior: "smooth" });
+            }
+          };
+        }
+
+        if (next) {
+          next.onclick = function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const step = getStep();
+            const maxScroll = track.scrollWidth - track.clientWidth;
+            if (track.scrollLeft >= maxScroll - 15) {
+              track.scrollTo({ left: 0, behavior: "smooth" });
+            } else {
+              track.scrollBy({ left: step, behavior: "smooth" });
+            }
+          };
+        }
+
+        // Mouse drag support
+        let isDown = false;
+        let startX = 0;
+        let scrollLeft = 0;
+        let dragged = false;
+
+        track.addEventListener("mousedown", (e) => {
+          isDown = true;
+          dragged = false;
+          startX = e.pageX - track.offsetLeft;
+          scrollLeft = track.scrollLeft;
+          track.style.scrollBehavior = "auto";
+        });
+
+        window.addEventListener("mouseup", () => {
+          if (isDown) {
+            isDown = false;
+            track.style.scrollBehavior = "smooth";
+          }
+        });
+
+        track.addEventListener("mousemove", (e) => {
+          if (!isDown) return;
+          const x = e.pageX - track.offsetLeft;
+          const walk = x - startX;
+          if (Math.abs(walk) > 5) dragged = true;
+          track.scrollLeft = scrollLeft - walk;
+        });
+
+        items.forEach((item) => {
+          item.addEventListener(
+            "click",
+            (e) => {
+              if (dragged) {
+                e.stopImmediatePropagation();
+                e.preventDefault();
+              }
+            },
+            true,
+          );
+        });
+
+        track.addEventListener("scroll", () => {
+          requestAnimationFrame(updateDots);
+        });
+
+        renderDots();
+        window.addEventListener("resize", () => {
+          renderDots();
+          updateDots();
+        });
+      })();
+    </script>
+  </body>
+</html>

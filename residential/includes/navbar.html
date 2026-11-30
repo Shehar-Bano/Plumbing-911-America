@@ -1,0 +1,87 @@
+<!-- ========================================================
+     1. TOP ANNOUNCEMENT BAR (Header Bar)
+======================================================== -->
+<div class="top-bar">
+    <div class="container top-bar-inner">
+        <div class="top-bar-left">
+            <a href="../commercial/locations.html" class="top-bar-location-link" title="View Our Location" style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 7px;"><i class="fa-solid fa-location-dot" style="color: #60a5fa;"></i> 13601 Preston Rd, W786, Dallas, TX 75240</a>
+            <span><i class="fa-solid fa-shield-halved" style="color: #60a5fa;"></i> Licensed &amp; Insured</span>
+        </div>
+        <div class="top-bar-center">
+            <a href="{{REVIEWS_URL}}" target="_blank" rel="noopener noreferrer" class="top-bar-center-link" title="Read Google Reviews">
+                <span class="stars-yellow">★★★★★</span>
+                <span>5.0 (20+ Reviews)</span>
+            </a>
+        </div>
+        <div class="top-bar-right">
+            <span><i class="fa-solid fa-credit-card" style="color: #60a5fa;"></i> Financing Available</span>
+        </div>
+    </div>
+</div>
+
+<!-- ========================================================
+     2. MAIN NAVIGATION HEADER / NAVBAR
+======================================================== -->
+<header class="site-header main-header">
+    <div class="container navbar-container">
+        <!-- Logo -->
+        <a href="{{HOME_URL}}" class="logo-wrapper logo-link" aria-label="911 Plumbing America Homepage">
+            <img src="{{ROOT}}images/logo.png" alt="911 Plumbing America Logo" class="logo-img site-logo" onerror="this.src='images/logo.png'">
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <nav aria-label="Main Navigation">
+            <ul class="nav-menu">
+                <li><a href="{{HOME_URL}}" class="nav-link {{HOME_ACTIVE}}">Home</a></li>
+                <li><a href="{{SERVICES_URL}}" class="nav-link">Services</a></li>
+                <li><a href="{{WATER_HEATERS_URL}}" class="nav-link {{WATER_HEATERS_ACTIVE}}">Water Heaters</a></li>
+                <li><a href="{{SEWER_URL}}" class="nav-link {{SEWER_ACTIVE}}">Sewer &amp; Drains</a></li>
+                <li><a href="../commercial/locations.html" class="nav-link">Location</a></li>
+                <li><a href="{{REVIEWS_URL}}" class="nav-link" target="_blank" rel="noopener noreferrer">Reviews</a></li>
+            </ul>
+        </nav>
+
+        <!-- Right Call CTA Button -->
+        <div class="header-cta-wrapper">
+            <a href="tel:8176595098" class="header-phone-btn" title="Call Now 817-659-5098">
+                <i class="fa-solid fa-phone"></i>
+                <span>817-659-5098</span>
+            </a>
+            <span class="emergency-tag">24/7 Emergency Service</span>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open Navigation Menu"
+            onclick="toggleMobileMenu(true)">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+<!-- Mobile Navigation Drawer Backdrop -->
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="toggleMobileMenu(false)"></div>
+
+<!-- Mobile Navigation Drawer -->
+<div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
+    <div class="drawer-header">
+        <img src="{{ROOT}}images/logo.png" alt="911 Plumbing America" class="drawer-logo" onerror="this.src='images/logo.png'">
+        <button class="drawer-close-btn" onclick="toggleMobileMenu(false)" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="drawer-nav-list">
+        <li><a href="{{HOME_URL}}" class="{{HOME_ACTIVE}}" onclick="toggleMobileMenu(false)">Home</a></li>
+        <li><a href="{{SERVICES_URL}}" onclick="toggleMobileMenu(false)">Services</a></li>
+        <li><a href="{{WATER_HEATERS_URL}}" class="{{WATER_HEATERS_ACTIVE}}" onclick="toggleMobileMenu(false)">Water Heaters</a></li>
+        <li><a href="{{SEWER_URL}}" class="{{SEWER_ACTIVE}}" onclick="toggleMobileMenu(false)">Sewer &amp; Drains</a></li>
+        <li><a href="../commercial/locations.html" onclick="toggleMobileMenu(false)">Location</a></li>
+        <li><a href="{{REVIEWS_URL}}" target="_blank" rel="noopener noreferrer" onclick="toggleMobileMenu(false)">Reviews</a></li>
+    </ul>
+    <div class="drawer-actions">
+        <a href="tel:8176595098" class="drawer-btn-call">
+            <i class="fa-solid fa-phone"></i> Call 817-659-5098
+        </a>
+        <button class="drawer-btn-schedule site-schedule-btn" type="button" onclick="handleScheduleClick(event)">
+            <i class="fa-regular fa-calendar-check"></i> Schedule Online
+        </button>
+    </div>
+</div>
+

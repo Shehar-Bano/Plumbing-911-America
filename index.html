@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>911 Plumbing America | Residential &amp; Commercial Plumbing Experts</title>
+  <meta name="description"
+    content="911 Plumbing America - Choose Residential Services or Commercial Plumbing Services in Dallas-Fort Worth, TX. Call or text 817-659-5098.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Google Fonts: Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,700;1,800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000000;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, 'Montserrat', sans-serif;
+    }
+
+    .gateway-wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .fullscreen-bg-video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      z-index: 1;
+    }
+
+    .video-vignette-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.28);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    /* Top Logo Branding */
+    .gateway-top-brand {
+      position: absolute;
+      top: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      text-align: center;
+    }
+
+    .gateway-logo {
+      height: 54px;
+      width: auto;
+      filter: drop-shadow(0 3px 12px rgba(0, 0, 0, 0.7));
+    }
+
+    /* Center 2 Simple Buttons (Matching User Screenshot) */
+    .gateway-center-content {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .gateway-buttons-group {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-gateway-sector {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      background: rgba(22, 22, 22, 0.78);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      color: #ffffff !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-gateway-sector:hover {
+      background: #ffffff;
+      color: #0b1e33 !important;
+      border-color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Corner Controls */
+    .gateway-controls-corner {
+      position: absolute;
+      bottom: 20px;
+      right: 24px;
+      z-index: 15;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .gateway-control-pill {
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 18px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .gateway-control-pill:hover {
+      background: rgba(0, 0, 0, 0.85);
+      border-color: #ffffff;
+    }
+
+    @media (max-width: 540px) {
+      .gateway-top-brand {
+        top: 20px;
+      }
+
+      .gateway-logo {
+        height: 44px;
+      }
+
+      .gateway-buttons-group {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        max-width: 260px;
+      }
+
+      .btn-gateway-sector {
+        width: 100%;
+        padding: 12px 20px;
+        font-size: 14px;
+        text-align: center;
+      }
+
+      .gateway-controls-corner {
+        bottom: 12px;
+        right: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="gateway-wrapper">
+    <video id="pvcProjectVideo" class="fullscreen-bg-video" autoplay muted loop playsinline preload="auto"
+      poster="video/poster.jpg">
+      <source src="video/IMG_8026.MOV" type="video/mp4">
+      <source src="video/IMG_8026.MOV" type="video/quicktime">
+      Your browser does not support HTML5 video playback.
+    </video>
+    <div class="video-vignette-overlay"></div>
+
+    <!-- Top Logo Branding -->
+    <div class="gateway-top-brand">
+      <img src="images/logo.png" alt="911 Plumbing America Logo" class="gateway-logo">
+    </div>
+
+    <!-- Center 2 Simple Buttons -->
+    <div class="gateway-center-content">
+      <div class="gateway-buttons-group">
+        <a href="residential/index.html" class="btn-gateway-sector" title="Residential Services">
+          Residential Services
+        </a>
+        <a href="commercial/index.html" class="btn-gateway-sector" title="Commercial Services">
+          Commercial Services
+        </a>
+      </div>
+    </div>
+
+
+
+
+</body>
+
+</html>
